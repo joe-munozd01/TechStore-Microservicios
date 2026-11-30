@@ -5,7 +5,7 @@ Este proyecto consiste en la migración de un sistema monolítico a una arquitec
 
 ### Integrantes
 * José Muñoz
-* Felipe Baez
+* Nicolas Figueroa
 
 ### Arquitectura del Sistema
 El ecosistema está compuesto por 10 contenedores orquestados que interactúan entre sí de forma transparente:
